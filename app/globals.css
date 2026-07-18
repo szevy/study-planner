@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+.input {
+  @apply w-full rounded-lg bg-white/5 border border-white/10 px-3 py-2 text-sm text-slate-100
+    placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent;
+}
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition disabled:opacity-40 disabled:cursor-not-allowed;
+}
+.btn-primary {
+  @apply btn bg-brand-600 hover:bg-brand-500 text-white;
+}
+.btn-ghost {
+  @apply btn bg-white/5 hover:bg-white/10 text-slate-100 border border-white/10;
+}
+.card {
+  @apply rounded-2xl bg-white/[0.03] border border-white/10 p-5;
+}
+.chip {
+  @apply inline-block rounded-full bg-brand-500/15 text-brand-200 border border-brand-500/25 px-2 py-0.5 text-xs;
+}
+
+/* markdown */
+.md {
+  @apply text-[15px] leading-relaxed text-slate-200;
+}
+.md h1 {
+  @apply text-xl font-semibold text-white mt-4 mb-2;
+}
+.md h2 {
+  @apply text-lg font-semibold text-white mt-4 mb-2;
+}
+.md h3 {
+  @apply text-base font-semibold text-brand-200 mt-3 mb-1;
+}
+.md p {
+  @apply my-2;
+}
+.md ul {
+  @apply list-disc pl-5 my-2 space-y-1;
+}
+.md ol {
+  @apply list-decimal pl-5 my-2 space-y-1;
+}
+.md code {
+  @apply bg-white/10 rounded px-1 py-0.5 text-[13px] text-brand-200;
+}
+.md pre {
+  @apply bg-black/40 border border-white/10 rounded-lg p-3 my-3 overflow-x-auto;
+}
+.md pre code {
+  @apply bg-transparent p-0 text-slate-200;
+}
+.md a {
+  @apply text-brand-300 underline;
+}
+.md table {
+  @apply w-full my-3 text-sm border-collapse;
+}
+.md th,
+.md td {
+  @apply border border-white/10 px-2 py-1 text-left align-top;
+}
+.md th {
+  @apply bg-white/5 text-white;
+}
+.md hr {
+  @apply my-4 border-white/10;
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-area,
+  .print-area * {
+    color: #000 !important;
+  }
+  .md code {
+    background: #eee;
+    color: #000;
+  }
+  .md th {
+    background: #eee;
+  }
+  .md th,
+  .md td,
+  .md pre,
+  .md table {
+    border-color: #bbb !important;
+  }
+}
